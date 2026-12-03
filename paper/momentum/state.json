@@ -1,8 +1,270 @@
 {
- "cash": 501174.87443288683,
- "positions": {},
- "last_rebalance_month": "2026-11",
- "fills": [],
+ "cash": 16791.629703249317,
+ "positions": {
+  "CUPID": [
+   57,
+   434.94933690608394,
+   "2026-12-03"
+  ],
+  "STLTECH": [
+   37,
+   676.3261506732499,
+   "2026-12-03"
+  ],
+  "LAURUSLABS": [
+   9,
+   2575.6216494208197,
+   "2026-12-03"
+  ],
+  "ATHERENERG": [
+   12,
+   1946.2479545428919,
+   "2026-12-03"
+  ],
+  "DIVISLAB": [
+   2,
+   12491.263905984863,
+   "2026-12-03"
+  ],
+  "WELCORP": [
+   10,
+   2381.4979966075757,
+   "2026-12-03"
+  ],
+  "SANSERA": [
+   5,
+   5020.958935252259,
+   "2026-12-03"
+  ],
+  "ANANDRATHI": [
+   10,
+   2433.110648337215,
+   "2026-12-03"
+  ],
+  "CPPLUS": [
+   5,
+   4299.38399844954,
+   "2026-12-03"
+  ],
+  "SONACOMS": [
+   26,
+   941.0539800802138,
+   "2026-12-03"
+  ],
+  "WELSPUNLIV": [
+   86,
+   289.3816152802575,
+   "2026-12-03"
+  ],
+  "SAILIFE": [
+   13,
+   1900.4480387390959,
+   "2026-12-03"
+  ],
+  "PVRINOX": [
+   14,
+   1680.6682903030019,
+   "2026-12-03"
+  ],
+  "GLAND": [
+   7,
+   3457.5465721797,
+   "2026-12-03"
+  ],
+  "HFCL": [
+   140,
+   178.8704050522899,
+   "2026-12-03"
+  ],
+  "AETHER": [
+   13,
+   1923.398032609207,
+   "2026-12-03"
+  ],
+  "LENSKART": [
+   34,
+   724.581499039398,
+   "2026-12-03"
+  ],
+  "ACUTAAS": [
+   6,
+   4161.082135562351,
+   "2026-12-03"
+  ],
+  "AEGISLOG": [
+   18,
+   1353.8549996435695,
+   "2026-12-03"
+  ],
+  "SYRMA": [
+   15,
+   1602.497672149374,
+   "2026-12-03"
+  ]
+ },
+ "last_rebalance_month": "2026-12",
+ "fills": [
+  {
+   "date": "2026-12-03",
+   "symbol": "CUPID",
+   "side": "BUY",
+   "qty": 57,
+   "price": 434.43,
+   "charges": 29.37
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "STLTECH",
+   "side": "BUY",
+   "qty": 37,
+   "price": 675.52,
+   "charges": 29.65
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "LAURUSLABS",
+   "side": "BUY",
+   "qty": 9,
+   "price": 2572.57,
+   "charges": 27.46
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "ATHERENERG",
+   "side": "BUY",
+   "qty": 12,
+   "price": 1943.94,
+   "charges": 27.67
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "DIVISLAB",
+   "side": "BUY",
+   "qty": 2,
+   "price": 12476.46,
+   "charges": 29.6
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "WELCORP",
+   "side": "BUY",
+   "qty": 10,
+   "price": 2378.68,
+   "charges": 28.22
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SANSERA",
+   "side": "BUY",
+   "qty": 5,
+   "price": 5015.01,
+   "charges": 29.74
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "ANANDRATHI",
+   "side": "BUY",
+   "qty": 10,
+   "price": 2430.23,
+   "charges": 28.83
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "CPPLUS",
+   "side": "BUY",
+   "qty": 5,
+   "price": 4294.29,
+   "charges": 25.47
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SONACOMS",
+   "side": "BUY",
+   "qty": 26,
+   "price": 939.94,
+   "charges": 28.99
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "WELSPUNLIV",
+   "side": "BUY",
+   "qty": 86,
+   "price": 289.04,
+   "charges": 29.49
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SAILIFE",
+   "side": "BUY",
+   "qty": 13,
+   "price": 1898.2,
+   "charges": 29.27
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "PVRINOX",
+   "side": "BUY",
+   "qty": 14,
+   "price": 1678.68,
+   "charges": 27.88
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "GLAND",
+   "side": "BUY",
+   "qty": 7,
+   "price": 3453.45,
+   "charges": 28.68
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "HFCL",
+   "side": "BUY",
+   "qty": 140,
+   "price": 178.66,
+   "charges": 29.67
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "AETHER",
+   "side": "BUY",
+   "qty": 13,
+   "price": 1921.12,
+   "charges": 29.63
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "LENSKART",
+   "side": "BUY",
+   "qty": 34,
+   "price": 723.72,
+   "charges": 29.19
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "ACUTAAS",
+   "side": "BUY",
+   "qty": 6,
+   "price": 4156.15,
+   "charges": 29.58
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "AEGISLOG",
+   "side": "BUY",
+   "qty": 18,
+   "price": 1352.25,
+   "charges": 28.87
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SYRMA",
+   "side": "BUY",
+   "qty": 15,
+   "price": 1600.6,
+   "charges": 28.48
+  }
+ ],
  "equity": [
   {
    "date": "2026-10-27",
@@ -69,6 +331,12 @@
    "equity": 501174.87,
    "cash": 501174.87,
    "n_positions": 0
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 503429.57,
+   "cash": 16791.63,
+   "n_positions": 20
   }
  ],
  "regime_log": [
@@ -76,9 +344,35 @@
    "month": "2026-11",
    "exposure": 0.0,
    "why": "bear: index < 200-DMA, breadth 31%"
+  },
+  {
+   "month": "2026-12",
+   "exposure": 1.0,
+   "why": "bull: index > 200-DMA, breadth 53%"
   }
  ],
- "last_regime": "invest 0%: bear: index < 200-DMA, breadth 31%",
- "last_target": [],
- "last_exposure": 0.0
+ "last_regime": "invest 100%: bull: index > 200-DMA, breadth 53%",
+ "last_target": [
+  "CUPID",
+  "STLTECH",
+  "LAURUSLABS",
+  "ATHERENERG",
+  "DIVISLAB",
+  "WELCORP",
+  "SANSERA",
+  "ANANDRATHI",
+  "CPPLUS",
+  "SONACOMS",
+  "WELSPUNLIV",
+  "SAILIFE",
+  "PVRINOX",
+  "GLAND",
+  "HFCL",
+  "AETHER",
+  "LENSKART",
+  "ACUTAAS",
+  "AEGISLOG",
+  "SYRMA"
+ ],
+ "last_exposure": 1.0
 }

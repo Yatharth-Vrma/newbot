@@ -1,10 +1,10 @@
 {
- "cash": 888.7932715372017,
+ "cash": 882.2310348592023,
  "units": {
-  "LIQUIDBEES": 5
+  "LIQUIDBEES": 8
  },
- "invested": 6000.0,
- "last_month": "2026-11",
+ "invested": 9000.0,
+ "last_month": "2026-12",
  "orders": [
   {
    "date": "2026-10-28",
@@ -26,6 +26,13 @@
    "symbol": "LIQUIDBEES",
    "units": 5,
    "price": 1000.99
+  },
+  {
+   "date": "2026-12-03",
+   "side": "BUY",
+   "symbol": "LIQUIDBEES",
+   "units": 3,
+   "price": 1001.0
   }
  ],
  "equity": [
@@ -88,17 +95,18 @@
    "value": 5888.79,
    "invested": 6000.0,
    "nifty_sip_value": 6582.09
+  },
+  {
+   "date": "2026-12-03",
+   "value": 8882.23,
+   "invested": 9000.0,
+   "nifty_sip_value": 9673.17
   }
  ],
- "bench_units": 22.0,
- "bench_cash": 241.2506817867784,
+ "bench_units": 33.0,
+ "bench_cash": 14.72843261605476,
  "last_pick": [
   "LIQUIDBEES"
  ],
- "last_scores": {
-  "GOLDBEES": 0.0209,
-  "MON100": 0.0147,
-  "MID150BEES": -0.0553,
-  "NIFTYBEES": -0.0625
- }
+ "last_scores": {}
 }

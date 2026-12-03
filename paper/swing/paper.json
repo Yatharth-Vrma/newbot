@@ -4,7 +4,16 @@
     "ICICIBANK": 7,
     "BHARTIARTL": 4
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "P1796305893646TCS",
+      "symbol": "TCS",
+      "side": "BUY",
+      "qty": 3,
+      "limit": 2525.0,
+      "date": "2026-12-03"
+    }
+  ],
   "fills": [
     {
       "id": "P1793214044577ICICIBANK",
@@ -31,6 +40,6 @@
       "status": "FILLED"
     }
   ],
-  "peak_equity": 101451.08243434482,
-  "last_equity": 101451.08243434482
+  "peak_equity": 101653.68204371982,
+  "last_equity": 101653.68204371982
 }
