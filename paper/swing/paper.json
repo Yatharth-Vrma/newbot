@@ -5,7 +5,16 @@
     "BHARTIARTL": 4,
     "TCS": 3
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "P1796769479399AXISBANK",
+      "symbol": "AXISBANK",
+      "side": "BUY",
+      "qty": 6,
+      "limit": 1468.55,
+      "date": "2026-12-07"
+    }
+  ],
   "fills": [
     {
       "id": "P1793214044577ICICIBANK",
@@ -44,6 +53,6 @@
       "status": "FILLED"
     }
   ],
-  "peak_equity": 101839.33008185054,
-  "last_equity": 101839.33008185054
+  "peak_equity": 102143.53003302241,
+  "last_equity": 102143.53003302241
 }
