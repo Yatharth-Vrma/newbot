@@ -1,19 +1,11 @@
 {
-  "cash": 81937.08243434482,
+  "cash": 74364.33008185054,
   "positions": {
     "ICICIBANK": 7,
-    "BHARTIARTL": 4
+    "BHARTIARTL": 4,
+    "TCS": 3
   },
-  "pending": [
-    {
-      "id": "P1796305893646TCS",
-      "symbol": "TCS",
-      "side": "BUY",
-      "qty": 3,
-      "limit": 2525.0,
-      "date": "2026-12-03"
-    }
-  ],
+  "pending": [],
   "fills": [
     {
       "id": "P1793214044577ICICIBANK",
@@ -38,8 +30,20 @@
       "fill_price": 2095.047,
       "charges": 9.94,
       "status": "FILLED"
+    },
+    {
+      "id": "P1796305893646TCS",
+      "symbol": "TCS",
+      "side": "BUY",
+      "qty": 3,
+      "limit": 2525.0,
+      "date": "2026-12-03",
+      "fill_date": "2026-12-04",
+      "fill_price": 2521.2599999999998,
+      "charges": 8.97,
+      "status": "FILLED"
     }
   ],
-  "peak_equity": 101653.68204371982,
-  "last_equity": 101653.68204371982
+  "peak_equity": 101839.33008185054,
+  "last_equity": 101839.33008185054
 }
