@@ -1,18 +1,35 @@
 {
-  "cash": 74364.33008185054,
+  "cash": 65656.26574184211,
   "positions": {
     "ICICIBANK": 7,
     "BHARTIARTL": 4,
-    "TCS": 3
+    "TCS": 3,
+    "AXISBANK": 6
   },
   "pending": [
     {
-      "id": "P1796769479399AXISBANK",
+      "id": "P1796867105016TCS",
+      "symbol": "TCS",
+      "side": "SELL",
+      "qty": 3,
+      "limit": 2640.4,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "P1796867105016BHARTIARTL",
+      "symbol": "BHARTIARTL",
+      "side": "SELL",
+      "qty": 4,
+      "limit": 2013.45,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "P1796867105016AXISBANK",
       "symbol": "AXISBANK",
-      "side": "BUY",
+      "side": "SELL",
       "qty": 6,
-      "limit": 1468.55,
-      "date": "2026-12-07"
+      "limit": 1412.7,
+      "date": "2026-12-08"
     }
   ],
   "fills": [
@@ -51,8 +68,20 @@
       "fill_price": 2521.2599999999998,
       "charges": 8.97,
       "status": "FILLED"
+    },
+    {
+      "id": "P1796769479399AXISBANK",
+      "symbol": "AXISBANK",
+      "side": "BUY",
+      "qty": 6,
+      "limit": 1468.55,
+      "date": "2026-12-07",
+      "fill_date": "2026-12-08",
+      "fill_price": 1449.6244744262694,
+      "charges": 10.32,
+      "status": "FILLED"
     }
   ],
   "peak_equity": 102143.53003302241,
-  "last_equity": 102143.53003302241
+  "last_equity": 90354.76623012336
 }
