@@ -1,21 +1,19 @@
-# Paper trading report: 2026-12-15
+# Paper trading report: 2026-12-16
 
 Fake money, real NSE prices. Nifty 50 column = what the same capital would be worth in a Nifty index fund since 2026-10-27.
 
 | Bot | Start capital | Equity now | Return | Nifty 50 same period |
 |---|---|---|---|---|
-| swing | ₹100,000 | ₹90,355 | -9.65% | +13.99% |
-| momentum | ₹500,000 | ₹506,291 | +1.26% | +13.99% |
-| intraday | ₹100,000 | ₹102,674 | +2.67% | +13.99% |
-| etf (Rs 3,000/month SIP) | invested ₹9,000 | ₹8,882 | -1.31% | same SIP in NIFTYBEES: ₹9,746 (+8.29%) |
+| swing | ₹100,000 | ₹90,355 | -9.65% | +13.85% |
+| momentum | ₹500,000 | ₹506,291 | +1.26% | +13.85% |
+| intraday | ₹100,000 | ₹102,674 | +2.67% | +13.85% |
+| etf (Rs 3,000/month SIP) | invested ₹9,000 | ₹8,882 | -1.31% | same SIP in NIFTYBEES: ₹9,776 (+8.63%) |
 
 ## Today
 
-**swing**: halted
+**swing**: already_done
 
-**momentum**: ok
-- regime: invest 100%: bull: index > 200-DMA, breadth 53%
-- holding 20: ACUTAAS, AEGISLOG, AETHER, ANANDRATHI, ATHERENERG, CPPLUS, CUPID, DIVISLAB, GLAND, HFCL, LAURUSLABS, LENSKART, PVRINOX, SAILIFE, SANSERA, SONACOMS, STLTECH, SYRMA, WELCORP, WELSPUNLIV
+**momentum**: already_done
 
 **intraday**: ok
 - mode: ACTIVE (learning period (19/40 trades))
