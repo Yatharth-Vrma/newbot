@@ -1,4 +1,4 @@
-# Paper trading report: 2026-12-18
+# Paper trading report: 2026-12-21
 
 Fake money, real NSE prices. Nifty 50 column = what the same capital would be worth in a Nifty index fund since 2026-10-27.
 
@@ -11,18 +11,14 @@ Fake money, real NSE prices. Nifty 50 column = what the same capital would be wo
 
 ## Today
 
-**swing**: halted
+**swing**: already_done
 
-**momentum**: ok
-- regime: invest 100%: bull: index > 200-DMA, breadth 53%
-- holding 20: ACUTAAS, AEGISLOG, AETHER, ANANDRATHI, ATHERENERG, CPPLUS, CUPID, DIVISLAB, GLAND, HFCL, LAURUSLABS, LENSKART, PVRINOX, SAILIFE, SANSERA, SONACOMS, STLTECH, SYRMA, WELCORP, WELSPUNLIV
+**momentum**: already_done
 
 **intraday**: ok
 - mode: ACTIVE (learning period (19/40 trades))
 - day P&L ₹0
 
-**etf**: ok
-- pick: LIQUIDBEES | scores (blended 3/6/12-month return): 
-- holding: 8 x LIQUIDBEES
+**etf**: already_done
 
 Files: `paper/history.csv`, `paper/swing/journal_paper.csv`, `paper/momentum/state.json`, `paper/intraday/journal.csv`.
