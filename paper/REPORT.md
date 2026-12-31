@@ -1,13 +1,13 @@
-# Paper trading report: 2026-12-30
+# Paper trading report: 2026-12-31
 
 Fake money, real NSE prices. Nifty 50 column = what the same capital would be worth in a Nifty index fund since 2026-10-27.
 
 | Bot | Start capital | Equity now | Return | Nifty 50 same period |
 |---|---|---|---|---|
-| swing | ₹100,000 | ₹90,355 | -9.65% | +11.10% |
-| momentum | ₹500,000 | ₹514,373 | +2.87% | +11.10% |
-| intraday | ₹100,000 | ₹102,674 | +2.67% | +11.10% |
-| etf (Rs 3,000/month SIP) | invested ₹9,000 | ₹8,882 | -1.31% | same SIP in NIFTYBEES: ₹9,497 (+5.52%) |
+| swing | ₹100,000 | ₹90,355 | -9.65% | +10.24% |
+| momentum | ₹500,000 | ₹512,062 | +2.41% | +10.24% |
+| intraday | ₹100,000 | ₹102,674 | +2.67% | +10.24% |
+| etf (Rs 3,000/month SIP) | invested ₹9,000 | ₹8,882 | -1.31% | same SIP in NIFTYBEES: ₹9,452 (+5.03%) |
 
 ## Today
 

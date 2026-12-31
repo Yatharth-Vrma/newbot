@@ -185,6 +185,12 @@
    "value": 8882.23,
    "invested": 9000.0,
    "nifty_sip_value": 9496.95
+  },
+  {
+   "date": "2026-12-30",
+   "value": 8882.23,
+   "invested": 9000.0,
+   "nifty_sip_value": 9452.4
   }
  ],
  "bench_units": 33.0,
